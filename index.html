@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil – REGARD SUR LE SÉNÉGAL</title>
+<meta name="description" content="Explorez le Sénégal, découvrez ses merveilles : destinations, écotourisme, culture, patrimoine, gastronomie et conseils pour voyager au Sénégal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.galerie{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:0}
+.galerie img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:6px}
+.photo-large{margin:0}
+.photo-large img{width:100%;height:auto;max-height:480px;object-fit:cover;display:block;border-radius:8px}
+.photo-large figcaption{margin-top:.5rem;font-size:.9rem;opacity:.8}
+@media (max-width:520px){.galerie{grid-template-columns:1fr}}
+
+.hero{position:relative;overflow:hidden;color:#fff;min-height:min(78vh,620px);display:flex;align-items:center;
+ background:linear-gradient(180deg,#0A2E1B 0%,#6B4320 55%,#C98A2B 100%)}
+.hero>.wrap{position:relative;z-index:2;padding-top:3rem;padding-bottom:7rem}
+.hero h1,.hero p,.hero .kick,.hero .slogan{color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.hero .btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+.hero .hsvg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;z-index:1}
+.hero.has-photo{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.5) 100%),url(images/baobab-senegal.jpg) center/cover no-repeat}
+.hero.has-photo .hsvg{display:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+ <div class="wrap bar">
+  <a class="brand" href="index.html">REGARD SUR LE SÉNÉGAL</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="ecotourisme.html">Écotourisme</a></li><li><a href="culture.html">Culture et patrimoine</a></li><li><a href="gastronomie.html">Gastronomie</a></li><li><a href="conseils.html">Conseils pratiques</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  <form class="search" role="search" onsubmit="return false"><label class="sr" for="q">Rechercher</label><input id="q" type="search" placeholder="Rechercher…" autocomplete="off"><ul id="res" hidden></ul></form>
+ </div>
+</header>
+<main id="contenu">
+
+<section class="hero"><div class="wrap"><p class="kick">Explorez • Découvrez • Partagez</p><h1>REGARD SUR LE SÉNÉGAL</h1><p class="slogan">Explorez le Sénégal, découvrez ses merveilles.</p>
+<p>Bienvenue au pays de la Teranga. Des plages de la Petite-Côte aux forêts de la Casamance, des dunes de Lompoul aux mangroves du Saloum, ce site présente les destinations, le patrimoine et les saveurs du tourisme au Sénégal.</p>
+<p><a class="btn" href="destinations.html">Voir les destinations</a> <a class="btn alt" href="a-propos.html">À propos du site</a></p></div><svg class="hsvg" viewBox="0 0 1000 170" role="img" aria-label="Silhouette d’un baobab devant un soleil couchant" preserveAspectRatio="xMidYMax slice"><circle cx="760" cy="104" r="62" fill="#C98A2B"/><path d="M0 128Q250 112 500 126T1000 120V170H0Z" fill="#0B3B23"/><g fill="#0A2E1B"><path d="M214 140Q222 112 220 92h24q-2 20 8 48z"/><path d="M232 94L190 66M232 94V56M232 94l42-30M232 94l-64-10M232 94l64-8" stroke="#0A2E1B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="188" cy="62" r="20"/><circle cx="232" cy="50" r="24"/><circle cx="276" cy="60" r="20"/><circle cx="162" cy="80" r="16"/><circle cx="302" cy="82" r="16"/></g><path d="M0 150Q250 138 500 148T1000 144V170H0Z" fill="#0A2E1B"/></svg></section>
+<section class="blk"><div class="wrap"><h2 class="t">À découvrir en premier</h2><div class="cards"><a class="card" href="culture.html#goree" style="--c:#0E5A7A"><img src="images/goree-1.jpg" onerror="this.onerror=null;this.src='images/goree.svg'" alt="L’île de Gorée : maisons colorées, bougainvillée et mer" width="600" height="300" loading="lazy"><span class="tag">Culture et patrimoine</span><b>Île de Gorée</b><span>Dakar · Patrimoine mondial de l’UNESCO depuis 1978</span></a><a class="card" href="ecotourisme.html#saloum" style="--c:#0F4D2E"><img src="images/saloum-1.jpg" onerror="this.onerror=null;this.src='images/saloum.svg'" alt="Le delta du Saloum : mangrove, pirogue et oiseaux" width="600" height="300" loading="lazy"><span class="tag">Écotourisme</span><b>Le delta du Saloum</b><span>Centre-ouest · Inscrit au patrimoine mondial de l’UNESCO en 2011</span></a><a class="card" href="destinations.html#lacrose" style="--c:#C98A2B"><img src="images/lac-rose-1.jpg" onerror="this.onerror=null;this.src='images/lac-rose.svg'" alt="Le Lac Rose, lac rosé bordé de dunes et de tas de sel" width="600" height="300" loading="lazy"><span class="tag">Destinations</span><b>Le Lac Rose</b><span>Lac Retba · Presqu’île du Cap-Vert</span></a><a class="card" href="destinations.html#casamance" style="--c:#0F4D2E"><img src="images/casamance-1.jpg" onerror="this.onerror=null;this.src='images/casamance.svg'" alt="La Casamance : palmiers, collines vertes et fleuve" width="600" height="300" loading="lazy"><span class="tag">Destinations</span><b>La Casamance</b><span>Sud du Sénégal · Ziguinchor, Cap Skirring, Carabane</span></a><a class="card" href="gastronomie.html#saveurs" style="--c:#C98A2B"><img src="images/gastronomie-1.jpg" onerror="this.onerror=null;this.src='images/thieboudienne.svg'" alt="Un plat de thieboudienne : riz, poisson et légumes" width="600" height="300" loading="lazy"><span class="tag">Gastronomie</span><b>Gastronomie sénégalaise</b><span>Plats, boissons et rituels du partage</span></a><a class="card" href="destinations.html#dakar" style="--c:#0E5A7A"><img src="images/dakar-1.jpg" onerror="this.onerror=null;this.src='images/dakar.svg'" alt="Dakar et le Monument de la Renaissance africaine" width="600" height="300" loading="lazy"><span class="tag">Destinations</span><b>Dakar</b><span>Capitale · Corniche, musées et marchés</span></a><a class="card" href="culture.html#saint-louis" style="--c:#8A3B2A"><img src="images/saint-louis-1.jpg" onerror="this.onerror=null;this.src='images/saint-louis.svg'" alt="Saint-Louis : pont Faidherbe et maisons coloniales" width="600" height="300" loading="lazy"><span class="tag">Culture et patrimoine</span><b>Saint-Louis</b><span>Nord · Patrimoine mondial de l’UNESCO depuis 2000</span></a><a class="card" href="culture.html#touba" style="--c:#0F4D2E"><img src="images/touba-1.jpg" onerror="this.onerror=null;this.src='images/touba.svg'" alt="Touba : la Grande Mosquée et ses minarets" width="600" height="300" loading="lazy"><span class="tag">Culture et patrimoine</span><b>Touba</b><span>Ville sainte du mouridisme · Grand Magal</span></a></div></div></section>
+<section class="blk soft"><div class="wrap"><h2 class="t">Les rubriques du site</h2><div class="rubs"><a class="rub" href="destinations.html"><b>Destinations</b><span>Régions, villes et sites à découvrir.</span></a><a class="rub" href="ecotourisme.html"><b>Écotourisme</b><span>Nature, mangroves et tourisme durable.</span></a><a class="rub" href="culture.html"><b>Culture et patrimoine</b><span>Histoire, traditions et monuments.</span></a><a class="rub" href="gastronomie.html"><b>Gastronomie</b><span>Plats et boissons du pays.</span></a><a class="rub" href="conseils.html"><b>Conseils pratiques</b><span>Saisons, hébergement, préparation du séjour.</span></a><a class="rub" href="a-propos.html"><b>À propos</b><span>Le site et ses thématiques.</span></a></div></div></section>
+</main>
+<footer>
+ <div class="wrap fgrid">
+  <div><b>REGARD SUR LE SÉNÉGAL</b><br>Explorez le Sénégal, découvrez ses merveilles.</div>
+  <div><a href="destinations.html">Destinations</a> · <a href="culture.html">Culture</a> · <a href="gastronomie.html">Gastronomie</a> · <a href="conseils.html">Conseils</a></div>
+  <div>Contact : <a href="mailto:aphata.sambe@univ-thies.sn">aphata.sambe@univ-thies.sn</a><br>© 2026 REGARD SUR LE SÉNÉGAL</div>
+ </div>
+</footer>
+<script>(function(){var h=document.querySelector('.hero');if(!h)return;var i=new Image();i.onload=function(){h.classList.add('has-photo')};i.src='images/baobab-senegal.jpg';})();</script>
+<script src="js/main.js"></script>
+</body>
+</html>

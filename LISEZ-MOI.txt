@@ -1,0 +1,16 @@
+REGARD SUR LE SÉNÉGAL – mode d'emploi des photos
+
+Déposez vos photos dans le dossier images/ avec EXACTEMENT ces noms (JPG).
+Tant qu'une photo est absente, l'illustration SVG actuelle s'affiche à sa place.
+
+Accueil (image de couverture) : baobab-senegal.jpg
+Galeries (jusqu'à 6 photos par rubrique ; déjà en place : Gorée, Saloum, Lac Rose, Casamance, gastronomie (8), Dakar, Saint-Louis, Touba) :
+  goree-1.jpg … goree-4.jpg
+  saloum-1.jpg … saloum-4.jpg
+  lac-rose-1.jpg … lac-rose-4.jpg
+  casamance-1.jpg … casamance-4.jpg
+  gastronomie-1.jpg … gastronomie-4.jpg
+  dakar-1.jpg … dakar-4.jpg
+  saint-louis-1.jpg … saint-louis-4.jpg
+  touba-1.jpg … touba-4.jpg
+La photo « -1 » de chaque rubrique sert aussi de vignette sur la page d'accueil.

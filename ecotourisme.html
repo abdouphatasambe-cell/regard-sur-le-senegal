@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Écotourisme – REGARD SUR LE SÉNÉGAL</title>
+<meta name="description" content="Écotourisme au Sénégal : delta du Saloum, mangroves, oiseaux et campements communautaires.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.galerie{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:0}
+.galerie img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:6px}
+.photo-large{margin:0}
+.photo-large img{width:100%;height:auto;max-height:480px;object-fit:cover;display:block;border-radius:8px}
+.photo-large figcaption{margin-top:.5rem;font-size:.9rem;opacity:.8}
+@media (max-width:520px){.galerie{grid-template-columns:1fr}}
+.galerie:empty{display:block;min-height:220px;background:var(--fb) center/cover no-repeat;border-radius:6px}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+ <div class="wrap bar">
+  <a class="brand" href="index.html">REGARD SUR LE SÉNÉGAL</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Accueil</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="ecotourisme.html" aria-current="page">Écotourisme</a></li><li><a href="culture.html">Culture et patrimoine</a></li><li><a href="gastronomie.html">Gastronomie</a></li><li><a href="conseils.html">Conseils pratiques</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  <form class="search" role="search" onsubmit="return false"><label class="sr" for="q">Rechercher</label><input id="q" type="search" placeholder="Rechercher…" autocomplete="off"><ul id="res" hidden></ul></form>
+ </div>
+</header>
+<main id="contenu">
+<section class="phead"><div class="wrap"><h1>Écotourisme et nature</h1><p>Parcs, mangroves et tourisme durable.</p></div></section><div class="wrap list"><article id="saloum" style="--c:#0F4D2E"><div><span class="tag">Écotourisme</span><h2>Le delta du Saloum : mangroves, îles et oiseaux</h2><p class="meta">Centre-ouest · Inscrit au patrimoine mondial de l’UNESCO en 2011</p><p>Le delta du Saloum est un dédale de bolongs, de mangroves et d’îlots, parcouru surtout en pirogue. On y observe de nombreux oiseaux, on y rencontre des villages de pêcheurs et l’on peut dormir dans des campements gérés par les communautés.</p><h3>Pour prolonger</h3><p>À Joal-Fadiouth, l’île aux coquillages se rejoint par un pont en bois. Plus au nord, les dunes de Lompoul offrent une nuit en campement dans le désert.</p></div><figure class="galerie" style="--fb:url(images/saloum.svg)"><img onerror="this.remove()" src="images/saloum-1.jpg" alt="Vue aérienne des mangroves et des bolongs du delta du Saloum" width="600" height="400" loading="lazy"><img onerror="this.remove()" src="images/saloum-2.jpg" alt="Aigrettes perchées dans la mangrove du Saloum" width="600" height="400" loading="lazy"><img onerror="this.remove()" src="images/saloum-3.jpg" alt="Pirogues sur un bras du delta du Saloum au coucher du soleil" width="600" height="400" loading="lazy"><img onerror="this.remove()" src="images/saloum-4.jpg" alt="Pélicans et oiseaux aquatiques dans le delta du Saloum" width="600" height="400" loading="lazy"><img onerror="this.remove()" src="images/saloum-5.jpg" alt="Îlot de mangrove et bateaux dans le delta du Saloum" width="600" height="400" loading="lazy"><img onerror="this.remove()" src="images/saloum-6.jpg" alt="Îlots de mangrove du delta du Saloum vus du ciel" width="600" height="400" loading="lazy"></figure></article></div>
+</main>
+<footer>
+ <div class="wrap fgrid">
+  <div><b>REGARD SUR LE SÉNÉGAL</b><br>Explorez le Sénégal, découvrez ses merveilles.</div>
+  <div><a href="destinations.html">Destinations</a> · <a href="culture.html">Culture</a> · <a href="gastronomie.html">Gastronomie</a> · <a href="conseils.html">Conseils</a></div>
+  <div>Contact : <a href="mailto:aphata.sambe@univ-thies.sn">aphata.sambe@univ-thies.sn</a><br>© 2026 REGARD SUR LE SÉNÉGAL</div>
+ </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
